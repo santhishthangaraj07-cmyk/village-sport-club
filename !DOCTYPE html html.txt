@@ -1,0 +1,261 @@
+<!DOCTYPE html> <html>  
+<head>  
+<title>Village Sports Club</title> <style>  
+body {  
+    margin: 0;  
+    font-family: Arial;  
+    background-color: lightblue;  
+}  
+  
+header {  
+    background-color: darkblue;  
+    color: white;  
+    text-align: center;  
+    padding: 15px;  
+}  
+  
+nav {  
+    background-color: orange;  
+    padding: 15px;  
+    text-align: center;  
+}  
+  
+nav a {  
+    color: white;  
+    text-decoration: none;  
+    padding: 10px;  
+    font-weight: bold;  
+}  
+  
+nav a:hover {  
+    background-color: darkblue;  
+}  
+  
+.page {  
+    padding: 15px;  
+    min-height: 350px;  
+    display: none;  
+}  
+  
+#home {  
+    display: block;  
+}  
+  
+.page:target {  
+    display: block;  
+}  
+  
+body:not(:has(.page:target)) #home {  
+    display: block;  
+}  
+  
+.banner {  
+    background-color: lightpink;  
+    text-align: center;  
+    padding: 25px;  
+}  
+  
+.box {  
+    background-color: white;  
+    padding: 20px;  
+    margin: 15px;  
+    border-radius: 10px;  
+}  
+  
+.images {  
+    text-align: center;  
+    padding: 10px;  
+}  
+  
+.images img {  
+    width: 130px;  
+    height: 90px;  
+    object-fit: cover;  
+    margin: 5px;  
+    border-radius: 5px;  
+}  
+  
+table {  
+    width: 100%;  
+    border-collapse: collapse;  
+}  
+  
+th, td {  
+    border: 1px solid black;  
+    padding: 10px;  
+    text-align: center;  
+}  
+  
+th {  
+    background-color: darkblue;  
+    color: white;  
+}  
+  
+.btn {  
+    display: inline-block;  
+    background-color: orange;  
+    color: white;  
+    padding: 10px 15px;  
+    margin: 5px;  
+    text-decoration: none;  
+    border-radius: 5px;  
+}  
+  
+.btn:hover {  
+    background-color: darkblue;  
+}  
+  
+.form-box {  
+    background-color: white;  
+    max-width: 450px;  
+    margin: 20px auto;  
+    padding: 20px;  
+    border-radius: 10px;  
+}  
+  
+label {  
+    display: block;  
+    margin-top: 12px;  
+    font-weight: bold;  
+}  
+  
+input, select, textarea {  
+    width: 100%;  
+    padding: 10px;  
+    margin-top: 5px;  
+    box-sizing: border-box;  
+}  
+  
+button {  
+    background-color: darkblue;  
+    color: white;  
+    padding: 10px 15px;  
+    margin-top: 15px;  
+    border: none;  
+    cursor: pointer;  
+}  
+  
+footer {  
+    background-color: darkblue;  
+    color: white;  
+    text-align: center;  
+    padding: 20px;  
+}  
+  
+@media(max-width:600px) {  
+    nav a {  
+        display: inline-block;  
+        padding: 8px;  
+    }  
+  
+    .images img {  
+        width: 100px;  
+        height: 75px;  
+    }  
+}  
+</style> </head> <body> <header>  
+<h1>WELCOME TO VILLAGE SPORTS CLUB</h1>  
+<h3>PLAY STRONG | STAY FIT | WIN TOGETHER</h3>  
+</header> <nav>  
+<a href="#home">HOME</a>  
+<a href="#sports">SPORTS</a>  
+<a href="#registration">REGISTRATION</a>  
+</nav> <!-- HOME PAGE --> <section id="home" class="page"> <div class="banner">  
+<h2>ABOUT VILLAGE SPORTS CLUB</h2>  
+<p>We Train Strong Sports Players</p>  
+<p>Join our club and develop your sporting skills.</p>  
+</div> <div class="box">  
+<h2>ABOUT US</h2>  
+<p>Village Sports Club provides the training for students  
+and sports lovers. We encourage teamwork, fitness, Nothing is impossible Everything is possible   
+discipline and confidence.</p>  
+</div> <div class="box">  
+<h2>OUR FACILITIES</h2>  
+<ul>  
+<li>Experienced Coaches</li>  
+<li>Indoor and Outdoor Games</li>  
+<li>Fitness Training</li>  
+<li>Sports Equipment</li>  
+<li>Daily Practice Sessions</li>  
+<li>Friendly Competitions</li>  
+</ul>  
+</div> <div class="box">  
+<h2>OUR MOTTO</h2>  
+<h3>HEALTHY BODY - HEALTHY MIND</h3>  
+<p>Sports Build Confidence , Teamwork and discipline.</p> <a href="#sports" class="btn">NEXT PAGE</a>
+<a href="#registration" class="btn">JOIN NOW</a>
+
+</div> </section> <!-- SPORTS PAGE --> <section id="sports" class="page"> <div class="box">  
+<h2>AVAILABLE SPORTS AND COURSES</h2> <div class="images">  
+<img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=300" alt="Running">  
+<img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?w=300" alt="Cricket">  
+<img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?w=300" alt="Basketball">  
+</div> <table>  
+<tr>  
+<th>S.NO</th>  
+<th>SPORTS NAME</th>  
+<th>TRAINING TIME</th>  
+</tr> <tr><td>1</td><td>Volleyball</td><td>Morning</td></tr>  
+<tr><td>2</td><td>Badminton</td><td>Evening</td></tr>  
+<tr><td>3</td><td>Cricket</td><td>Morning</td></tr>  
+<tr><td>4</td><td>Basketball</td><td>Evening</td></tr>  
+<tr><td>5</td><td>Football</td><td>Morning</td></tr>  
+<tr><td>6</td><td>Gym and Fitness</td><td>Evening</td></tr> </table>  
+</div> <div class="box">  
+<h2>TRAINING PROGRAMS</h2> <ol>  
+<li>Beginner Level Training</li>  
+<li>Intermediate Level Training</li>  
+<li>Advanced Level Training</li>  
+<li>Physical Fitness Training</li>  
+<li>Team Practice</li>  
+</ol>  
+</div> <div class="box">  
+<a href="#home" class="btn">PREVIOUS PAGE</a>  
+<a href="#registration" class="btn">NEXT PAGE</a>  
+</div> </section> <!-- REGISTRATION PAGE --> <section id="registration" class="page"> <div class="form-box">  
+<h2>PLAYER REGISTRATION FORM</h2> <form onsubmit="alert('Registration submitted successfully!'); return false;"> <label>Player Name:</label>
+<input type="text" placeholder="Enter your name" required>
+
+<label>Age:</label>
+<input type="number" placeholder="Enter your age" min="5" required>
+
+<label>Email:</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Phone Number:</label>
+<input type="tel" placeholder="Enter phone number" required>
+
+<label>Gender:</label>
+<select required>
+
+<option value="">Select Gender</option>  
+<option>Male</option>  
+<option>Female</option>  
+<option>Other</option>  
+</select> <label>Select Sports:</label>
+<select required>
+
+<option value="">Choose Sports</option>  
+<option>Volleyball</option>  
+<option>Badminton</option>  
+<option>Cricket</option>  
+<option>Basketball</option>  
+<option>Football</option>  
+<option>Gym</option>  
+</select> <label>Address:</label>
+
+<textarea placeholder="Enter your address" required></textarea> <button type="submit">SUBMIT</button>
+<button type="reset">CLEAR</button>
+
+</form>  
+</div> <div class="box">  
+<a href="#sports" class="btn">PREVIOUS PAGE</a>  
+<a href="#home" class="btn">HOME PAGE</a>  
+</div> </section> <footer>  
+<h2>VILLAGE SPORTS CLUB</h2>  
+<p>Contact: 8148305005</p>  
+<p>Email: villagesportsclub@gmail.com</p>  
+<p>Address: Perundurai Erode, Tamil Nadu</p>  
+<p>Copyright © 2026 VSC Sports Club</p>  
+</footer> </body>  
+</html>
